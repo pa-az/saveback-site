@@ -12,7 +12,7 @@
     <header class="hero" style="padding-bottom: 8px;">
       <img src="icon.png" alt="SaveBack app icon" class="app-icon" style="width: 72px; height: 72px; border-radius: 16px;">
       <h1 style="font-size: 1.8rem;">Privacy Policy</h1>
-      <p class="effective">Effective July 22, 2026 &middot; Applies to SaveBack for iOS</p>
+      <p class="effective">Effective December 1, 2026 &middot; Applies to SaveBack for iOS</p>
     </header>
 
     <p>SaveBack is built to keep your data on your device. There are no accounts, no analytics, no advertising, no third-party SDKs, and no SaveBack servers. This policy explains what the app stores, and the one case where data leaves your phone.</p>
@@ -27,12 +27,13 @@
     </ul>
 
     <h2>What leaves your device</h2>
-    <p>One feature makes a network request: checking store flyers. When you run a flyer check, SaveBack sends a search query to <strong>Flipp</strong> (backflipp.wishabi.com), the public weekly-ad search service. That request contains:</p>
+    <p>One feature makes a network request: checking store flyers. When you run a flyer check (or when optional weekly background checks run), SaveBack fetches the store's current public weekly flyer from <strong>Flipp</strong> (backflipp.wishabi.com) using your postal code and matches your receipt items locally on your iPhone. In that primary path, your receipt item names never leave your device.</p>
+    <p>If a store does not publish a dedicated weekly flyer on Flipp, SaveBack falls back to Flipp's public item search using:</p>
     <ul>
       <li>generic product keywords derived from the receipt item's name (for example, "paper towels"), and</li>
       <li>the postal code you entered in Settings, so results match your local flyers.</li>
     </ul>
-    <p>No receipt image, price paid, personal identifier, or account information is sent. SaveBack has no accounts. Requests to Flipp are subject to Flipp's own privacy policy. Like any web service, Flipp can see the IP address the request comes from.</p>
+    <p>No receipt image, price paid, personal identifier, or account information is ever sent. SaveBack has no accounts. Requests to Flipp are subject to Flipp's own privacy policy. Like any web service, Flipp can see the IP address the request comes from.</p>
     <p>If you tap a deal or use the online price search, the link opens in your browser (flipp.com or google.com). Those sites operate under their own privacy policies.</p>
 
     <h2>Data retention and deletion</h2>
